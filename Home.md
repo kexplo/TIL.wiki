@@ -2,6 +2,8 @@
 
 페이지 따로 만들때까지 임시
 
+----
+
 # Windows 10에서 gVim 실행시 꺼지는 문제
 
 정확한 원인은 `Python 2.7.11의 인스톨러` 문제였다.
@@ -27,3 +29,23 @@ reg copy HKLM\SOFTWARE\Python\PythonCore\2.7 HKLM\SOFTWARE\Python\PythonCore\2.7
 * https://github.com/Valloric/YouCompleteMe/issues/2124
 * https://github.com/vim/vim/issues/717
 * https://github.com/vim/vim-win32-installer/blob/master/appveyor.bat#L89-L91
+
+---
+
+# Windows 8.1 App 을 Windows 10 (UWP)로 마이그레이션 하기 ( Migrate Windows 8.1 App to UWP )
+
+VS가 자동으로 해 줄줄 알았는데 안 해준다.. 
+
+2 가지 방법이 있다.
+
+## 마이그레이션 툴 이용하기
+
+VS용 확장 프로그램으로 제공 된다. 굿
+
+https://visualstudiogallery.msdn.microsoft.com/a3330659-0778-43fd-a967-5efb359dfd8f?tduid=(fa76f87e0d43ad39585d12a66ff690c6)(256380)(2459594)(TnL5HPStwNw-Epv7hCcZpMVgBe3qtd2GRg)()
+
+## 손으로 마이그레이션 하기
+
+다음 MSDN 문서를 참고한다.
+
+https://msdn.microsoft.com/ko-kr/library/mt148501.aspx
