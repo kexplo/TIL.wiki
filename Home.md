@@ -1,6 +1,8 @@
-# TIL by Kexplo (Chanwoong Kim)
+# TIL
 
 페이지 따로 만들때까지 임시
+
+by Kexplo (Chanwoong Kim)
 
 ----
 
