@@ -1,4 +1,4 @@
-# TIL
+# TIL by Kexplo (Chanwoong Kim)
 
 페이지 따로 만들때까지 임시
 
@@ -49,3 +49,13 @@ https://visualstudiogallery.msdn.microsoft.com/a3330659-0778-43fd-a967-5efb359df
 다음 MSDN 문서를 참고한다.
 
 https://msdn.microsoft.com/ko-kr/library/mt148501.aspx
+
+## 후기
+
+마이그레이션 툴을 이용해보니 완벽하게 해 주진 않는다.
+
+C# 프로젝트의 경우엔 MSDN 문서에서 설명하는 AnyCPU 타겟의 PropertyGroup 요소를 지워주지 못한다.
+
+그리고 UseDotNetNativeToolchain 값도 못 넣어주고..
+
+C++ 프로젝트의 경우엔 동작하지 않는 것 같다. 손으로 마이그레이션 해야 한다.
