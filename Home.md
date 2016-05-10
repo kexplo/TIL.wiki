@@ -38,21 +38,9 @@ reg copy HKLM\SOFTWARE\Python\PythonCore\2.7 HKLM\SOFTWARE\Python\PythonCore\2.7
 
 VS가 자동으로 해 줄줄 알았는데 안 해준다.. 
 
+VS 확장용 [마이그레이션 툴](https://visualstudiogallery.msdn.microsoft.com/a3330659-0778-43fd-a967-5efb359dfd8f?tduid=(fa76f87e0d43ad39585d12a66ff690c6)(256380)(2459594)(TnL5HPStwNw-Epv7hCcZpMVgBe3qtd2GRg)()
+)과 [MSDN 마이그레이션 가이드](https://msdn.microsoft.com/ko-kr/library/mt148501.aspx)가 존재한다.
 2 가지 방법이 있다.
-
-## 마이그레이션 툴 이용하기
-
-VS용 확장 프로그램으로 제공 된다. 굿
-
-https://visualstudiogallery.msdn.microsoft.com/a3330659-0778-43fd-a967-5efb359dfd8f?tduid=(fa76f87e0d43ad39585d12a66ff690c6)(256380)(2459594)(TnL5HPStwNw-Epv7hCcZpMVgBe3qtd2GRg)()
-
-## 손으로 마이그레이션 하기
-
-다음 MSDN 문서를 참고한다.
-
-https://msdn.microsoft.com/ko-kr/library/mt148501.aspx
-
-## 후기
 
 마이그레이션 툴을 이용해보니 완벽하게 해 주진 않는다.
 
@@ -60,4 +48,8 @@ C# 프로젝트의 경우엔 MSDN 문서에서 설명하는 AnyCPU 타겟의 Pro
 
 그리고 UseDotNetNativeToolchain 값도 못 넣어주고..
 
-C++ 프로젝트의 경우엔 동작하지 않는 것 같다. 손으로 마이그레이션 해야 한다.
+project.json, default.rd.xml 파일도 손으로 만들어 주어야 한다.
+
+심지어 C++ 프로젝트의 경우엔 동작하지 않는 것 같다.
+
+결론: 그냥 MSDN 문서 보고 손으로 해야 한다.....
