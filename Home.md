@@ -60,7 +60,7 @@ project.json 문서를 보면 알겠지만 버전이 딱 봐도 구버전이다.
 
 마이그레이션 작업이 끝난 뒤에 nuget 패키지 매니저를 이용해서 최신버전으로 업데이트 해야 한다.
 
-그리고 "frameworks" 키 하위에 `netcore50`값을 지워주고, 이렇게 맞춰준다.
+그리고 `frameworks` 키 하위에 `netcore50`키를 지워주고, 이렇게 맞춰준다.
 
 ```json
 "frameworks": {
